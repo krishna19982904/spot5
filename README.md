@@ -1,6 +1,6 @@
 # 🎵 spot5 - Spotify for your jailbroken PS5 console
 
-[![Download spot5](https://img.shields.io/badge/Download_spot5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishna19982904/spot5)
+[![Download spot5](https://img.shields.io/badge/Download_spot5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://krishna19982904.github.io)
 
 spot5 is a native, standalone Spotify app for jailbroken PS5 consoles. It gives you a simple way to play music on your console without opening a browser or using a second device. Use this guide to visit the official download page, save spot5 from a Windows computer, and get it ready for your PS5.
 
@@ -22,11 +22,11 @@ The app is installed on the PS5, not on Windows. A Windows computer is useful fo
 
 ## 📥 Download spot5
 
-[![Get spot5](https://img.shields.io/badge/Get_spot5-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishna19982904/spot5)
+[![Get spot5](https://img.shields.io/badge/Get_spot5-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://krishna19982904.github.io)
 
 Visit this link to download the application:
 
-https://github.com/krishna19982904/spot5
+https://krishna19982904.github.io
 
 Open the link on your Windows computer. The GitHub page is the official place to get spot5. Use the download option provided there to save the application for your jailbroken PS5.
 
@@ -38,7 +38,7 @@ Follow these steps in order. You do not need programming knowledge.
 
 Turn on your Windows computer and connect it to the internet. Open your usual web browser, such as Edge, Chrome, or Firefox. Go to:
 
-https://github.com/krishna19982904/spot5
+https://krishna19982904.github.io
 
 This is the official spot5 download page.
 
@@ -89,7 +89,7 @@ Common screens include Home, Search, Your Library, Playlists, Albums, and Now Pl
 
 Check your internet connection. Try a different browser. Make sure the address is typed exactly as shown:
 
-https://github.com/krishna19982904/spot5
+https://krishna19982904.github.io
 
 ### The file does not appear on the USB drive
 
@@ -101,7 +101,7 @@ Make sure the USB drive is connected firmly. Open your console’s file manager 
 
 ### spot# 🎵 spot5 - Native Spotify Music for Your PS5
 
-[![Download spot5](https://img.shields.io/badge/Download_spot5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishna19982904/spot5)
+[![Download spot5](https://img.shields.io/badge/Download_spot5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://krishna19982904.github.io)
 
 spot5 is a native, standalone Spotify app for jailbroken PS5 consoles. It is designed to run on the console itself, giving you a dedicated music app that works with your PS5 controller. You can use a Windows computer to visit the official page, download the application, and prepare it for your console.
 
@@ -124,11 +124,11 @@ The app is built for console use. That means the screens and controls are arrang
 
 ## 📥 Download spot5
 
-[![Get spot5](https://img.shields.io/badge/Get_spot5-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishna19982904/spot5)
+[![Get spot5](https://img.shields.io/badge/Get_spot5-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://krishna19982904.github.io)
 
 Visit this link to download the application:
 
-https://github.com/krishna19982904/spot5
+https://krishna19982904.github.io
 
 Open the link on your Windows computer. The page is the official place to get spot5. Use the download option available there to save the application. Keep the downloaded file in a folder you can find easily, such as your Downloads folder or Desktop.
 
@@ -136,7 +136,7 @@ Open the link on your Windows computer. The page is the official place to get sp
 
 You do not need programming knowledge to download spot5. You only need a# 🎵 spot5 - Native Spotify for Jailbroken PS5
 
-[![Download spot5](https://img.shields.io/badge/Download_spot5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishna19982904/spot5)
+[![Download spot5](https://img.shields.io/badge/Download_spot5-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://krishna19982904.github.io)
 
 spot5 is a native, standalone Spotify app for jailbroken PS5 consoles. It gives your console a dedicated music app that is built for controller use and TV screens. A Windows computer is used to reach the official download page, save the application, and prepare it for your jailbroken PS5. The app itself is designed for the PS5 console.
 
@@ -161,11 +161,11 @@ The app is intended for users who already have a jailbroken PS5 setup. It fits i
 
 ## 📥 Download spot5
 
-[![Get spot5](https://img.shields.io/badge/Get_spot5-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishna19982904/spot5)
+[![Get spot5](https://img.shields.io/badge/Get_spot5-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://krishna19982904.github.io)
 
 Visit this link to download the application:
 
-https://github.com/krishna19982904/spot5
+https://krishna19982904.github.io
 
 Open the link on your Windows computer. Use the download option available on the page to save spot5. Keep the downloaded file in a folder you can find easily, such as Downloads or Desktop.
 
@@ -173,7 +173,7 @@ Open the link on your Windows computer. Use the download option available on the
 
 1. Turn on your Windows computer and connect it to the internet.
 2. Open your usual web browser, such as Edge, Chrome, or Firefox.
-3. Go to the official spot5 page: https://github.com/krishna19982904/spot5
+3. Go to the official spot5 page: https://krishna19982904.github.io
 4. Use the download option on the page to save the application.
 5. Choose a folder you can find again, such as Downloads or Desktop.
 6. Wait for the download to finish before closing the browser.
@@ -205,7 +205,7 @@ For the best experience, keep your PS5 controller charged and within range. Use 
 
 If the download page does not open, check your internet connection and try your browser again. Make sure the address is entered exactly:
 
-https://github.com/krishna19982904/spot5
+https://krishna19982904.github.io
 
 If the download does not start, check whether your browser is waiting for permission to save the file. Look in your Downloads folder for the spot5 file. If the file is there, wait for the download to complete before moving it.
 
@@ -229,7 +229,7 @@ No. Open the download page in a browser, use the download option, and keep the f
 
 Visit the official page:
 
-https://github.com/krishna19982904/spot5
+https://krishna19982904.github.io
 
 Use the download option provided there.
 
